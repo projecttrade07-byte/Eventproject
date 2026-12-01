@@ -1,0 +1,10 @@
+
+node_modules
+.git
+.github
+test/
+secrets.txt
+.env
+.env.*
+*.log
+db/*.db
